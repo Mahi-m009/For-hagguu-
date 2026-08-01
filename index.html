@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Friendship Day ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/4ad53f5f7d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<div class="notification">
+<i class="fa-solid fa-gift"></i>
+<div>
+<h3>You have 1 Special Surprise 🎁</h3>
+<p>Scroll down slowly ❤️</p>
+</div>
+</div>
+
+<header>
+
+<h1>Happy Friendship Day 💜</h1>
+
+<p>
+Some people become friends...
+Some become family.
+Thank you for being both.
+</p>
+
+<a href="#special">
+<button>
+Start Journey ❤️
+</button>
+</a>
+
+</header>
+
+<section id="special">
+
+<h2>Why You're Special ✨</h2>
+
+<div class="cards">
+
+<div class="card">
+❤️
+<h3>Always There</h3>
+<p>
+No matter what happens,
+you always support me.
+</p>
+</div>
+
+<div class="card">
+😂
+<h3>Crazy Memories</h3>
+<p>
+Every memory with you
+becomes unforgettable.
+</p>
+</div>
+
+<div class="card">
+🌎
+<h3>Best Friend</h3>
+<p>
+Distance never changes
+our friendship.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Memory Gallery 📸</h2>
+
+<div class="gallery">
+
+<img src="img1.jpg">
+<img src="img2.jpg">
+<img src="img3.jpg">
+<img src="img4.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Friendship Meter ❤️</h2>
+
+<div class="meter">
+
+<div class="progress"></div>
+
+</div>
+
+<p style="text-align:center;font-size:28px;">
+100% Forever Friends 💜
+</p>
+
+</section>
+
+<section>
+
+<h2>Friendship Quotes 💜</h2>
+
+<p id="quote" style="text-align:center;font-size:28px;">
+Click below 👇
+</p>
+
+<button onclick="newQuote()">
+New Quote
+</button>
+
+</section>
+
+<section id="letter">
+
+<h2>A Letter For You 💌</h2>
+
+<div class="letter">
+
+Dear Friend,
+
+Thank you for always standing beside me.
+
+Thank you for making ordinary days
+feel extraordinary.
+
+No matter where life takes us,
+our friendship will always remain
+one of my favorite memories.
+
+Happy Friendship Day ❤️
+
+</div>
+
+</section>
+
+<section id="secretSection">
+
+<h2>One More Surprise 🎁</h2>
+
+<button onclick="showSecret()">
+Open Secret ❤️
+</button>
+
+<p id="secretMessage" style="display:none; margin-top:20px; font-size:24px;">
+No matter how many friends I make in life,
+you'll always have a special place in my heart. 💜
+Happy Friendship Day!
+</p>
+
+</section>
+
+<section class="ending">
+
+<h1>Forever Friends 💜</h1>
+
+<p>
+Best Friends Never Go Out Of Style.
+</p>
+</section>
+
+<section class="ending">
+
+<h2>Final Surprise 🎁</h2>
+
+<div id="giftBox" style="font-size:100px;cursor:pointer;">
+🎁
+</div>
+
+<p>
+Tap the gift...
+</p>
+
+<h2 id="giftMessage" style="display:none;">
+💜 Happy Friendship Day 💜<br>
+Thank you for being the best friend ever! ❤️
+</h2>
+
+</section>
+
+
+
+<button id="topBtn">
+⬆
+</button>
+
+<audio id="music" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<div id="counter">
+
+💜 Friendship Power
+<br>
+
+<span id="count">0%</span>
+
+</div>
+
+
+
+<section>
+
+<h2>Friendship Quiz 🤩</h2>
+
+<p id="quizQuestion">
+Who is crazier?
+</p>
+
+<button onclick="quizAnswer('me')">😎 Me</button>
+
+<button onclick="quizAnswer('you')">😂 You</button>
+
+<button onclick="quizAnswer('both')">🤪 Both</button>
+
+<p id="quizResult" style="margin-top:20px;font-size:26px;"></p>
+
+</section>
+
+<section>
+
+<h2>Friendship Promise 🤝</h2>
+
+<button id="promiseBtn">
+🤝 I Promise We'll Stay Friends Forever
+</button>
+
+</section>
+
+<h1 style="text-align:center;padding:80px;font-size:50px;">
+💜 Thank You For Visiting 💜
+<br>
+Happy Friendship Day ❤️
+</h1>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
